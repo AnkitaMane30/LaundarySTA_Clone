@@ -1,0 +1,33 @@
+.app__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+.app__phone { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.phone { position: relative; width: 270px; aspect-ratio: 9 / 18.5; border-radius: 40px; background: #060f1e; border: 3px solid var(--gold); padding: 12px; box-shadow: 0 30px 60px rgba(0,0,0,.4); }
+.phone__notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 20px; background: #060f1e; border-radius: 0 0 14px 14px; z-index: 2; }
+.phone__screen { width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: var(--navy-2); }
+.phone__screen img, .phone__screen .img-placeholder { width: 100%; height: 100%; object-fit: cover; }
+.phone__controls { display: flex; align-items: center; gap: 12px; }
+.phone__toggle, .phone__indicator { display: grid; place-items: center; color: var(--gold); background: transparent; border: 1px solid rgba(232,184,68,.55); cursor: pointer; }
+.phone__toggle { width: 34px; height: 34px; border-radius: 50%; }
+.phone__indicators { display: flex; align-items: center; gap: 8px; }
+.phone__indicator { width: 9px; height: 9px; padding: 0; border-radius: 50%; }
+.phone__indicator--active { background: var(--gold); }
+.phone__toggle:focus-visible, .phone__indicator:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
+.app h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); font-weight: 800; }
+.app__lead { margin-top: 18px; color: var(--grey); font-size: 1.05rem; max-width: 560px; }
+.app__features { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; }
+.app__features li { display: flex; gap: 14px; align-items: flex-start; }
+.app__feature-icon { flex: none; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px; border: 1px solid rgba(232,184,68,.5); color: var(--gold); }
+.app__features h3 { font-size: 1rem; font-weight: 700; }
+.app__features p { color: var(--grey); font-size: .9rem; margin-top: 2px; }
+.app__stores { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+.store-badge { display: inline-flex; align-items: center; gap: 12px; min-height: 68px; min-width: 204px; padding: 10px 26px; border: 1px solid rgba(232,184,68,.22); border-radius: 999px; background: #061a36; color: var(--white); text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,.18); transition: transform .2s, background .2s, box-shadow .2s; }
+.store-badge__icon { flex: none; color: var(--gold); fill: currentColor; }
+.store-badge__copy { display: flex; flex-direction: column; line-height: 1.15; }
+.store-badge__copy small { color: #9eacc1; font-family: var(--font-body); font-size: .69rem; font-weight: 700; letter-spacing: .035em; }
+.store-badge__copy strong { color: var(--white); font-family: var(--font-head); font-size: 1.05rem; font-weight: 800; white-space: nowrap; }
+a.store-badge:hover { transform: translateY(-2px); background: #0a2345; box-shadow: 0 14px 28px rgba(0,0,0,.24); }
+.store-badge--off { background: transparent; color: var(--grey); border: 1.5px dashed rgba(185,197,213,.5); cursor: default; box-shadow: none; }
+@media (max-width: 900px) {
+  .app__grid { grid-template-columns: 1fr; }
+  .phone { width: 230px; }
+}
+@media (max-width: 560px) { .app__features { grid-template-columns: 1fr; } }

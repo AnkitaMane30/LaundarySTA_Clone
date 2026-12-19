@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Laundrysta">
+  <circle cx="120" cy="120" r="116" fill="#0B1D38"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#E8B844" stroke-width="3"/>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#E8B844" stroke-width="1" opacity=".45"/>
+  <g fill="none" stroke="#E8B844" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 82 v-8 c0-3.500 3-5.500 6-5.500 c4.500 0 7.500-3.200 7.500-7.500 c0-4.500-3.500-7.500-8.500-7.500 c-4.500 0-7.500 3-7.500 7.500"/>
+    <path d="M120 82 L66 110 Q60 114 67 114 H173 Q180 114 174 110 Z"/>
+  </g>
+  <text x="120" y="154" text-anchor="middle" textLength="148" lengthAdjust="spacingAndGlyphs" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" fill="#FFFFFF">Laundrysta</text>
+  <path d="M120 163 l2 4.500 4.500 2 -4.500 2 -2 4.500 -2 -4.500 -4.500 -2 4.500 -2 z" fill="#E8B844"/>
+  <text x="120" y="190" text-anchor="middle" textLength="140" lengthAdjust="spacing" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.500" font-weight="600" fill="#E8B844">PREMIUM CARE FOR EVERY FABRIC</text>
+</svg>

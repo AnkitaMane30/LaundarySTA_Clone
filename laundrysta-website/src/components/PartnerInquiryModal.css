@@ -1,0 +1,25 @@
+.partner-inquiry-backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 24px; background: rgba(5, 19, 40, .78); backdrop-filter: blur(12px); }
+.partner-inquiry-dialog { position: relative; width: min(100%, 564px); padding: 40px; border: 1px solid rgba(232, 184, 68, .4); border-radius: 36px; background: #081d3e; color: var(--white); box-shadow: 0 24px 80px rgba(0, 0, 0, .35); }
+.partner-inquiry-close { position: absolute; top: 22px; right: 22px; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgba(185, 197, 213, .18); border-radius: 50%; background: transparent; color: var(--white); cursor: pointer; }
+.partner-inquiry-close:hover, .partner-inquiry-dismiss:hover { border-color: var(--gold); color: var(--gold); }
+.partner-inquiry-badge { display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border: 1px solid rgba(232, 184, 68, .2); border-radius: 999px; background: rgba(232, 184, 68, .1); color: var(--gold); font: 700 .78rem var(--font-head); letter-spacing: .06em; }
+.partner-inquiry-dialog h2 { margin-top: 12px; padding-right: 20px; font-size: clamp(1.35rem, 3vw, 1.65rem); }
+.partner-inquiry-description { margin-top: 10px; color: #c4cfdf; font-size: .98rem; line-height: 1.65; }
+.partner-inquiry-contact { margin-top: 28px; padding: 20px 22px; border: 1px solid rgba(185, 197, 213, .12); border-radius: 28px; background: rgba(4, 17, 37, .25); }
+.partner-inquiry-contact h3 { color: var(--gold); font-size: .82rem; letter-spacing: .04em; }
+.partner-inquiry-email { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; font-size: .98rem; }
+.partner-inquiry-email a { color: var(--gold); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.partner-inquiry-email a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.partner-inquiry-contact p { margin-top: 14px; color: #9eacc1; font-size: .88rem; line-height: 1.6; }
+.partner-inquiry-actions { display: flex; gap: 12px; margin-top: 30px; }
+.partner-inquiry-email-button { flex: 1; min-height: 50px; padding-inline: 16px; font-size: .82rem; letter-spacing: .04em; }
+.partner-inquiry-dismiss { min-height: 50px; padding: 12px 24px; border-color: rgba(185, 197, 213, .14); background: transparent; color: #c4cfdf; font-size: .82rem; }
+
+@media (max-width: 560px) {
+  .partner-inquiry-backdrop { padding: 16px; }
+  .partner-inquiry-dialog { padding: 28px 22px; border-radius: 28px; }
+  .partner-inquiry-close { top: 16px; right: 16px; }
+  .partner-inquiry-email { flex-direction: column; gap: 4px; }
+  .partner-inquiry-actions { flex-direction: column; }
+  .partner-inquiry-dismiss { width: 100%; }
+}

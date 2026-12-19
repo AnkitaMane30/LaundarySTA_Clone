@@ -1,0 +1,31 @@
+.footer { background: var(--navy); color: var(--grey); padding-top: 72px; border-top: 1px solid rgba(232,184,68,.25); }
+.footer__grid { display: grid; grid-template-columns: 1.2fr .9fr 1.2fr 1.3fr; gap: 40px; padding-bottom: 56px; }
+.footer__brand { color: var(--white); }
+.footer__brand p { margin: 18px 0 16px; color: var(--grey); font-size: .95rem; max-width: 320px; }
+.footer__tagline { color: var(--gold); font-family: var(--font-head); font-weight: 700; font-size: .78rem; letter-spacing: .14em; }
+.footer h4 { color: var(--white); font-size: 1.05rem; margin-bottom: 20px; }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.footer a { text-decoration: none; transition: color .2s; }
+.footer a:hover { color: var(--gold); }
+.footer__contact li { display: flex; gap: 14px; align-items: flex-start; font-size: .95rem; }
+.footer__contact svg { color: var(--gold); flex: none; margin-top: 3px; }
+.footer__contact address { font-style: normal; overflow-wrap: anywhere; }
+.footer__contact a { overflow-wrap: anywhere; }
+.footer__portal { border: 1px solid rgba(185,197,213,.3); background: var(--navy-2); border-radius: 18px; padding: 28px; }
+.footer__portal-label { color: var(--gold); font-family: var(--font-head); font-weight: 700; font-size: .75rem; letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.footer__portal h4 { font-size: 1.2rem; margin-bottom: 12px; }
+.footer__portal p { font-size: .9rem; }
+.footer__portal .btn { width: 100%; margin-top: 20px; font-size: .82rem; letter-spacing: .04em; text-align: center; }
+.footer__support { margin-top: 16px; font-size: .85rem; }
+.footer__support a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.footer__bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 24px 0; border-top: 1px solid rgba(185,197,213,.2); font-size: .88rem; }
+.footer__bottom-links { display: flex; align-items: center; gap: 24px; }
+.footer__top { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(185,197,213,.35); background: transparent; color: var(--gold); display: grid; place-items: center; cursor: pointer; transition: background .2s, color .2s; }
+.footer__top:hover { background: var(--gold); color: var(--navy); }
+
+@media (max-width: 1024px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .footer__grid { grid-template-columns: 1fr; gap: 36px; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+}
+.footer__brand .logo-img { height: 110px; }

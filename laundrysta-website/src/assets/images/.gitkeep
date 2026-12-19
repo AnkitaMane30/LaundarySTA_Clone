@@ -1,0 +1,6 @@
+*** Add File: D:\Infoyashonand\LaundrySTA Landing page\laundrysta-website\src\components\Navbar.jsx
+function Navbar() {
+  return null
+}
+
+export default Navbar
